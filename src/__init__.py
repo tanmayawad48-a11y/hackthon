@@ -1,0 +1,2 @@
+"""StockSense inventory intelligence package."""
+
